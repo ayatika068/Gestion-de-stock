@@ -1,0 +1,78 @@
+.leftNav{
+    width: 220px;
+    min-width: 220px;
+    height: max-content;
+    background-color: #0377e4;
+    justify-content: center;
+    padding-top: 5px;
+    height: 100vh;
+    position: sticky;
+    top: 0;
+}
+
+.leftNav .logo{
+    font-size: 20px;
+    color: white;
+    font-weight: 500;
+    padding: 10px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.leftNav p{
+    font-size: 16px;
+    color: white;
+    font-weight: 500;
+    padding: 10px;
+    cursor: pointer;
+    width: 100%;
+    padding-left: 0px;
+    
+}
+
+
+.leftNav .leftNavLinkContainer{
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    border-bottom: 1px solid rgb(53, 151, 255); 
+    padding-left: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.leftNav .leftNavLinkContainer:hover{
+    color: white;
+    font-weight: 500;
+    cursor: pointer;
+    background-color: #0161b8;
+
+}
+
+
+
+@media screen and (max-width:900px) {
+    .leftNav{
+    width: 50px;
+    min-width: 50px;
+    height: max-content;
+    background-color: #0377e4;
+    justify-content: center;
+    padding-top: 5px;
+    height: 100vh;
+    position: sticky;
+    top: 0;
+}
+.leftNav p{
+    display: none;
+}
+.css-1pqqo0f-MuiSvgIcon-root{
+    display: inline !important;
+}
+
+.css-k0i5s6-MuiSvgIcon-root{
+    display: inline !important;
+}
+}

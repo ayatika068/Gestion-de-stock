@@ -1,0 +1,17 @@
+.pageContainer{
+    width:100%;
+    display: flex;
+    justify-content: center;
+}
+
+.pageContainerFlex{
+    width: 100%;
+}
+
+@media screen and (max-width:900px) {
+
+.pageContainerFlex{
+    width: calc(100% - 50px); 
+}
+
+}

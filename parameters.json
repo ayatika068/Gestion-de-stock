@@ -1,0 +1,91 @@
+{
+  "permissions": [
+    {
+      "uid": "7FKZpDGvEEVzCMygoIe9ibdzUG02",
+      "permissions": {
+        "canCreateProducts": true,
+        "canReadProducts": true,
+        "canUpdateProducts": true,
+        "canDeleteProducts": true,
+        "canCreateInvoices": true,
+        "canReadInvoices": true,
+        "canUpdateInvoices": true
+      },
+      "id": 1
+    },
+    {
+      "uid": "QirbQQtJleXUhqvS6UhzViBgm6P2",
+      "permissions": {
+        "canCreateProducts": false,
+        "canReadProducts": true,
+        "canUpdateProducts": false,
+        "canDeleteProducts": false,
+        "canCreateCategories": true,
+        "canReadCategories": true,
+        "canUpdateCategories": true,
+        "canDeleteCategories": true,
+        "canCreateInvoices": true,
+        "canReadInvoices": true,
+        "canUpdateInvoices": true,
+        "canDeleteInvoices": true,
+        "canCreateClients": true,
+        "canReadClients": true,
+        "canUpdateClients": true,
+        "canDeleteClients": true
+      },
+      "id": 2
+    }
+  ],
+  "categories": [
+    {
+      "id": 1774272906641,
+      "title": "vetements",
+      "description": "vetements categorie test 2",
+      "created_by": "mohssine",
+      "updated_by": "mohssine",
+      "createdAt": "2026-03-23T19:33:26.753Z"
+    },
+    {
+      "id": 1774993423444,
+      "title": "Outils de sport",
+      "description": " lala",
+      "created_by": "mohssine",
+      "createdAt": "2026-03-31T21:43:43.444Z",
+      "updated_by": "ahmed"
+    }
+  ],
+  "articles": [
+    {
+      "id": 1774294406752,
+      "title": "article 1",
+      "description": "test d'article",
+      "category": "vetements",
+      "price": "60",
+      "stock": "250",
+      "created_by": "mohssine",
+      "createdAt": "2026-03-23T19:33:26.753Z",
+      "updated_by": "ahmed"
+    },
+    {
+      "id": 1774993454277,
+      "title": "article 2",
+      "description": "",
+      "category": "Outils de sport",
+      "price": "150",
+      "stock": "0",
+      "created_by": "mohssine",
+      "createdAt": "2026-03-31T21:44:14.277Z",
+      "updated_by": "mohssine"
+    },
+    {
+      "id": 1774993480582,
+      "title": "article 3",
+      "description": "",
+      "category": "vetements",
+      "price": "80",
+      "stock": "250",
+      "created_by": "mohssine",
+      "createdAt": "2026-03-31T21:44:40.582Z"
+    }
+  ]
+}

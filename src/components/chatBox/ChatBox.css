@@ -1,0 +1,164 @@
+.chatBoxContainer{
+    width: 50px;
+    height: 50px;
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
+    z-index: 100;
+    margin: 0;
+    padding: 0;
+}
+
+.chatBoxContainer .iconContainer{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    background-color: #1976d2;
+    border-radius: 100%;
+    padding-left: 6px;
+    cursor: pointer;
+    transition: 0.5s ease-in-out;
+}
+
+.chatBoxContainer .iconContainerMessaging{
+    width: 350px;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    height: 450px;
+    border-top-right-radius: 5px;
+    border-top-left-radius: 5px;
+    background-color: white;
+    border: 1px solid rgb(155, 155, 155);
+    box-shadow: 2px 2px 5px rgb(167, 167, 167);
+    transition: 0.5s ease-in-out;
+}
+
+.chatHeader{
+    width: 100%;
+    background-color: #1976d2;
+    height: 50px;
+    border-top-right-radius: 5px;
+    border-top-left-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 10px;
+    padding-right: 2px;
+    margin-bottom: 15px;
+
+}
+
+.chatHeader .title{
+    color: white;
+}
+
+
+.chatBottom{
+    width: 100%;
+    background-color: white;
+    height: 50px;
+    position: absolute;
+    bottom: 0px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+.chatBottom input{
+    width: 90%;
+    height: 30px;
+    padding-left: 5px;
+    outline: none;
+    border-radius: 4px;
+    border: 1px solid rgb(157, 157, 157);
+    background-color: rgb(239, 239, 239);
+    padding-left: 5px;
+}
+
+.chatBottom button{
+    background-color: transparent;
+    border: none;
+}
+
+.agentMessageContainer{
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 18px;
+    position: relative;
+}
+
+.adminMessageContainer{
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    margin-bottom: 18px;
+    position: relative;
+}
+.agentMessage{
+    background-color: rgb(1, 198, 50);
+    min-height: 35px;
+    max-width: 250px;
+    margin-left: 5px;
+    margin-right: 5px;
+    border-radius: 10px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.adminDateText{
+    position: absolute;
+    bottom: -13px;
+    font-size: 10px;
+    color: gray;
+    left: 10px;
+}
+
+.agentDateText{
+    position: absolute;
+    bottom: -13px;
+    font-size: 10px;
+    color: gray;
+    right: 10px;
+}
+
+.adminMessage{
+    min-height: 35px;
+    max-width: 250px;
+    background-color: rgb(1, 142, 198);
+    margin-left: 5px;
+    border-radius: 10px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.agentMessage p{
+    color: rgb(255, 255, 255);
+    font-size: 14px;
+}
+
+.adminMessage p{
+    color: rgb(255, 255, 255);
+    font-size: 14px;
+}
+
+.messages{
+    overflow-y: auto;
+    height: 350px;
+    padding-bottom: 20px;
+}

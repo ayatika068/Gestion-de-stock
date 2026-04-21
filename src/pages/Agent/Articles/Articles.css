@@ -1,0 +1,72 @@
+.articleFormContainer{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.articleFormContainer form{
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.deleteModalContainer{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.389);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+}
+.deleteModal{
+    background-color: white;
+    width: 400px;
+    border-radius: 5px;
+    padding: 20px;
+    position: relative;
+}
+.deleteModal p{
+    font-size: medium;
+    font-weight: 500;
+    text-align: left;
+    width: 80%;
+}
+.deleteModal .deleteButton{
+    width: 49%;
+    padding: 5px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 15px;
+    font-size: medium;
+    color: white;
+    background-color: rgb(220, 53, 69);
+    margin-left: 1%;
+
+}
+.deleteModal .cancelButton{
+    width: 49%;
+    padding: 5px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 15px;
+    font-size: medium;
+    color: white;
+    background-color: rgb(108, 117, 129);
+}
